@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Кофейня Зёрнышко — кофе, десерты и завтраки.">
+    <title>Главная — Зёрнышко</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a href="index.html" class="logo">ЗЁРНЫШКО</a>
+        <nav class="nav" id="nav" aria-label="Основная навигация">
+          <a class="nav__link is-active" href="index.html">Главная</a>
+          <a class="nav__link" href="menu.html">Меню</a>
+          <a class="nav__link" href="about.html">О кофейне</a>
+          <a class="nav__link" href="booking.html">Бронирование</a>
+          <a class="nav__link" href="contacts.html">Контакты</a>
+        </nav>
+        <a href="booking.html" class="btn header__cta">Забронировать</a>
+        <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-layout">
+          <div>
+            <div class="hero__label">НЕБОЛЬШАЯ КОФЕЙНЯ У МЕТРО</div>
+            <h1 class="hero__title">Кофе и немного<br>времени для себя</h1>
+            <div class="hero__text">
+              <p>Заглядывайте на завтрак, за любимым напитком</p>
+              <p>или просто на короткую паузу в течение дня.</p>
+            </div>
+            <div class="hero__actions">
+              <a href="menu.html" class="btn">Посмотреть меню</a>
+              <a href="booking.html" class="btn btn--outline">Забронировать столик</a>
+            </div>
+          </div>
+
+          <!-- ГЛАВНОЕ ФОТО: замени путь в src на свой файл из папки images/interior/ -->
+          <img class="hero-image" src="images\interior\прянек.jpg" alt="Чашка кофе на столе">
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section__label">ПОЧЕМУ К НАМ ЗАХОДЯТ</div>
+          <h2 class="section__title">Просто, вкусно и по-домашнему</h2>
+
+          <div class="features">
+            <article class="feature-card">
+              <h3 class="feature-card__title">Хороший кофе</h3>
+              <p class="feature-card__text">Готовим на свежих зёрнах и внимательно следим за качеством.</p>
+            </article>
+            <article class="feature-card">
+              <h3 class="feature-card__title">Свежая выпечка</h3>
+              <p class="feature-card__text">Каждое утро готовим десерты и завтраки.</p>
+            </article>
+            <article class="feature-card">
+              <h3 class="feature-card__title">Уютная атмосфера</h3>
+              <p class="feature-card__text">Место, где приятно встретиться или поработать.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt">
+        <div class="container">
+          <div class="section__label">ПОПУЛЯРНОЕ</div>
+          <h2 class="section__title">Что попробовать</h2>
+
+          <div class="menu-grid">
+            <article class="menu-card">
+              <img class="menu-card__image" src="images\interior\kapuchino.png" alt="Капучино" loading="lazy">
+              <div class="menu-card__body">
+                <div class="menu-card__head">
+                  <h3 class="menu-card__title">Капучино</h3>
+                  <span class="menu-card__price">220 ₽</span>
+                </div>
+                <p class="menu-card__text">Эспрессо с молочной пеной.</p>
+              </div>
+            </article>
+
+            <article class="menu-card">
+              <img class="menu-card__image" src="images\interior\чизкейк.webp" alt="Чизкейк" loading="lazy">
+              <div class="menu-card__body">
+                <div class="menu-card__head">
+                  <h3 class="menu-card__title">Чизкейк</h3>
+                  <span class="menu-card__price">290 ₽</span>
+                </div>
+                <p class="menu-card__text">Нежный сливочный десерт.</p>
+              </div>
+            </article>
+
+            <article class="menu-card">
+              <img class="menu-card__image" src="images\interior\сырники.webp" alt="Сырники" loading="lazy">
+              <div class="menu-card__body">
+                <div class="menu-card__head">
+                  <h3 class="menu-card__title">Сырники</h3>
+                  <span class="menu-card__price">320 ₽</span>
+                </div>
+                <p class="menu-card__text">Подаются со сметаной и ягодным соусом.</p>
+              </div>
+            </article>
+          </div>
+
+          <p class="center-action">
+            <a class="btn btn--outline" href="menu.html">Всё меню</a>
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section__label">ОТЗЫВЫ ГОСТЕЙ</div>
+          <h2 class="section__title">Нам важно ваше мнение</h2>
+          <p class="small-note">Отзывы ниже приведены как примеры для учебного проекта.</p>
+
+          <div class="features">
+            <article class="feature-card">
+              <p>«Очень приятное место, вкусный кофе и спокойная атмосфера».</p>
+              <h3 class="feature-card__title">Анна</h3>
+            </article>
+            <article class="feature-card">
+              <p>«Захожу сюда на завтрак перед учёбой. Всё свежее!»</p>
+              <h3 class="feature-card__title">Илья</h3>
+            </article>
+            <article class="feature-card">
+              <p>«Уютно, чисто и большой выбор напитков».</p>
+              <h3 class="feature-card__title">Мария</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p class="footer__copy">© 2026 Кофейня «Зёрнышко». Учебный проект.</p>
+        <nav class="footer__nav">
+          <a href="menu.html">Меню</a>
+          <a href="about.html">О нас</a>
+          <a href="booking.html">Бронирование</a>
+          <a href="contacts.html">Контакты</a>
+        </nav>
+      </div>
+    </footer>
+
+    <button class="to-top" id="toTop" aria-label="Наверх">↑</button>
+    <script src="js/script.js"></script>
+  </body>
+</html>
