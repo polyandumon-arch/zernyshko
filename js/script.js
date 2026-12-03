@@ -13,17 +13,50 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
-  // Фильтр карточек меню без перезагрузки страницы.
+  // Фильтр и сортировка карточек меню без перезагрузки страницы.
   const filterButtons = document.querySelectorAll('.menu-filter');
-  const menuCards = document.querySelectorAll('.menu-card[data-category]');
-  filterButtons.forEach(function (button) {
-    button.addEventListener('click', function () {
-      const category = button.dataset.filter;
-      filterButtons.forEach(function (item) { item.classList.remove('is-active'); });
-      button.classList.add('is-active');
-      menuCards.forEach(function (card) { card.hidden = category !== 'all' && card.dataset.category !== category; });
+  const menuGrid = document.getElementById('menuGrid');
+  const menuSort = document.getElementById('menuSort');
+
+  if (menuGrid) {
+    const menuCards = Array.from(menuGrid.querySelectorAll('.menu-card[data-category]'));
+    let currentCategory = 'all';
+
+    function updateMenu() {
+      const sortType = menuSort ? menuSort.value : 'default';
+      const sortedCards = menuCards.slice();
+
+      if (sortType === 'price-asc' || sortType === 'price-desc') {
+        sortedCards.sort(function (a, b) {
+          const priceA = Number(a.querySelector('.menu-card__price').textContent.replace(/[^0-9]/g, ''));
+          const priceB = Number(b.querySelector('.menu-card__price').textContent.replace(/[^0-9]/g, ''));
+          return sortType === 'price-asc' ? priceA - priceB : priceB - priceA;
+        });
+      } else if (sortType === 'name') {
+        sortedCards.sort(function (a, b) {
+          const nameA = a.querySelector('.menu-card__title').textContent;
+          const nameB = b.querySelector('.menu-card__title').textContent;
+          return nameA.localeCompare(nameB, 'ru');
+        });
+      }
+
+      sortedCards.forEach(function (card) {
+        menuGrid.appendChild(card);
+        card.hidden = currentCategory !== 'all' && card.dataset.category !== currentCategory;
+      });
+    }
+
+    filterButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
+        currentCategory = button.dataset.filter;
+        filterButtons.forEach(function (item) { item.classList.remove('is-active'); });
+        button.classList.add('is-active');
+        updateMenu();
+      });
     });
-  });
+
+    if (menuSort) menuSort.addEventListener('change', updateMenu);
+  }
 
   // Ограничиваем дату бронирования сегодняшним днём и 30 днями вперёд.
   const dateInput = document.getElementById('bookingDate');

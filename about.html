@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Кофейня Зёрнышко — кофе, десерты и завтраки.">
+    <title>О кофейне — Зёрнышко</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a href="index.html" class="logo">ЗЁРНЫШКО</a>
+
+        <nav class="nav" id="nav" aria-label="Основная навигация">
+          <a class="nav__link" href="index.html">Главная</a>
+          <a class="nav__link" href="menu.html">Меню</a>
+          <a class="nav__link is-active" href="about.html">О кофейне</a>
+          <a class="nav__link" href="booking.html">Бронирование</a>
+          <a class="nav__link" href="contacts.html">Контакты</a>
+        </nav>
+
+        <a href="booking.html" class="btn header__cta">Забронировать</a>
+
+        <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="section__label">НЕСКОЛЬКО СЛОВ О НАС</div>
+          <h1 class="section__title">Место, куда хочется возвращаться</h1>
+
+          <div class="about-text">
+            <p>«Зёрнышко» — небольшая кофейня рядом с метро. Мы открылись с простой идеей: создать уютное место, где можно спокойно выпить кофе, позавтракать или встретиться с друзьями.</p>
+            <p>Мы выбираем качественные продукты, готовим напитки с заботой и стараемся, чтобы каждый гость чувствовал себя комфортно.</p>
+          </div>
+
+          <h2 class="section__title sub-title">Наш интерьер</h2>
+
+          <div class="photo-grid">
+            <!-- Замени src на реальные файлы из images/interior/ -->
+            <img src="images\interior\кофейня1.jpg" alt="Уютный зал кофейни">
+            <img src="images\interior\кофейня2.jpg" alt="Столики в кофейне">
+            <img src="images\interior\кофейня3.jpg" alt="Барная стойка кофейни">
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt">
+        <div class="container">
+          <div class="section__label">ЗНАКОМЬТЕСЬ</div>
+          <h2 class="section__title">Наша команда</h2>
+
+          <div class="features">
+            <article class="feature-card">
+              <h3 class="feature-card__title">Александр</h3>
+              <p class="feature-card__text">Бариста. Любит классический эспрессо и помогает выбрать напиток.</p>
+            </article>
+            <article class="feature-card">
+              <h3 class="feature-card__title">Екатерина</h3>
+              <p class="feature-card__text">Бариста. Отвечает за красивые кофейные напитки и хорошее настроение.</p>
+            </article>
+            <article class="feature-card">
+              <h3 class="feature-card__title">Дмитрий</h3>
+              <p class="feature-card__text">Бариста. Следит за качеством кофе и свежестью ингредиентов.</p>
+            </article>
+          </div>
+
+          <h2 class="section__title sub-title">Наши ценности</h2>
+          <p class="about-text">Качество, гостеприимство и внимание к деталям. Мы ценим простые вещи: хороший кофе, свежую еду и приятное общение.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p class="footer__copy">© 2026 Кофейня «Зёрнышко». Учебный проект.</p>
+
+        <nav class="footer__nav">
+          <a href="menu.html">Меню</a>
+          <a href="about.html">О нас</a>
+          <a href="booking.html">Бронирование</a>
+          <a href="contacts.html">Контакты</a>
+        </nav>
+      </div>
+    </footer>
+
+    <button class="to-top" id="toTop" aria-label="Наверх">↑</button>
+    <script src="js/script.js"></script>
+  </body>
+</html>
